@@ -1,0 +1,16 @@
+# nerd de aluguel — cuidados digitais
+
+> Suporte tecnológico, organização digital e aulas de tecnologia, com atendimento humano e acessível.
+
+O Nerd de Aluguel oferece suporte a celulares, computadores e smart TVs, orientação individual, organização de arquivos e pequenos projetos. Atendimento remoto no Brasil; quando necessário, o atendimento presencial é combinado previamente.
+
+## Páginas públicas oficiais
+
+- [Página inicial](https://cuidadosdigitais.com.br/): serviços, referências de valores, processo de atendimento e contato.
+- [Suporte remoto](https://cuidadosdigitais.com.br/suporte.html): orientação para baixar o RustDesk e iniciar uma sessão de suporte.
+
+## Contato profissional
+
+- E-mail: ramires@cuidadosdigitais.com.br
+
+As condições atuais de atendimento devem ser consultadas nas páginas oficiais. Este documento resume conteúdo público e não substitui o site.
