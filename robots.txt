@@ -1,0 +1,18 @@
+# Pesquisa pública: permite descoberta por buscadores e ferramentas de busca com IA.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# OAI-SearchBot é distinto do GPTBot (treinamento).
+User-agent: GPTBot
+Disallow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://cuidadosdigitais.com.br/sitemap.xml
