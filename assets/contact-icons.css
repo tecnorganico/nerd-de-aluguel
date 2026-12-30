@@ -8,3 +8,30 @@ a.icon-link.contact-action { justify-content: center; min-width: 0; line-height:
 a.icon-link.button { justify-content: center; }
 a.icon-link:focus-visible { outline-offset: 4px; }
 /* The text remains visible; the icon never becomes the only label. */
+
+/* CTA hierarchy: WhatsApp is the first action, with a stable saturated green. */
+a.icon-link[data-channel="whatsapp"],
+[data-theme="night"] a.icon-link[data-channel="whatsapp"],
+[data-theme="afternoon"] a.icon-link[data-channel="whatsapp"] {
+  background:#078044; color:#fff; border:2px solid #078044; border-radius:.75rem;
+  min-height:48px; font-weight:800; padding:.62rem .9rem;
+  justify-content:center; text-align:center; text-decoration:none;
+}
+a.icon-link[data-channel="whatsapp"] > .contact-icon,
+[data-theme="night"] a.icon-link[data-channel="whatsapp"] > .contact-icon,
+[data-theme="afternoon"] a.icon-link[data-channel="whatsapp"] > .contact-icon { color:#fff; }
+a.icon-link[data-channel="whatsapp"]:hover { background:#056536; border-color:#056536; color:#fff; text-decoration:underline; }
+a.icon-link[data-channel="whatsapp"]:focus-visible { outline:3px solid var(--clay,#a74330); outline-offset:4px; }
+a.icon-link.nav-wa { min-height:44px; padding:.35rem .65rem; border-radius:999px; font-size:.88rem; }
+a.icon-link.nav-wa > .contact-icon { width:1.1rem; height:1.1rem; flex-basis:1.1rem; }
+.cta-stack { display:grid; grid-template-columns:minmax(0,1fr); gap:.55rem; max-width:26rem; width:100%; margin-top:.8rem; }
+.cta-stack a { min-width:0; overflow-wrap:anywhere; }
+.cta-stack .cta-whatsapp { width:100%; line-height:1.35; }
+a.icon-link.cta-secondary { display:flex; align-items:center; justify-content:center; border:1.5px solid var(--ink,#173b3f); border-radius:.75rem; padding:.55rem .8rem; color:var(--ink,#173b3f); background:transparent; font-weight:750; text-decoration:none; min-height:48px; line-height:1.3; text-align:center; }
+a.icon-link.cta-secondary:hover { background:var(--cream,#f2e7d5); text-decoration:underline; }
+a.icon-link.cta-tertiary,.cta-details { display:inline-flex; justify-content:flex-start; text-align:left; align-items:center; min-height:44px; font-size:.93rem; font-weight:650; color:var(--ink,#173b3f); text-decoration:underline; text-underline-offset:.2em; }
+.cta-home { margin-top:0; max-width:none; }
+.cta-home .cta-details,.cta-home .cta-tertiary { justify-content:center; }
+.home-contacts .contact-action[data-channel="whatsapp"],.task-contacts .contact-action[data-channel="whatsapp"],.page-contacts .contact-action[data-channel="whatsapp"] { min-height:48px; }
+.home-contacts .contact-action[data-channel="email"],.task-contacts .contact-action[data-channel="email"],.page-contacts .contact-action[data-channel="email"] { min-height:48px; }
+@media(min-width:48rem){.cta-wide { grid-template-columns:repeat(2,minmax(0,1fr)); max-width:43rem; align-items:center; } .cta-wide .cta-tertiary{justify-content:center} }
