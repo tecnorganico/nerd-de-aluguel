@@ -15,7 +15,7 @@ Landing page estática, mobile-first e acessível para apresentar os serviços d
 - E-mail: `ramires@cuidadosdigitais.com.br`
 - WhatsApp: [+55 21 97722-9377](https://wa.me/5521977229377)
 
-O site apresenta suporte tecnológico, aulas e orientação, organização digital e pequenos projetos para pessoas, profissionais autônomos, coletivos e negócios locais. Os valores exibidos são referências por faixa e o escopo final é combinado antes de cada atendimento.
+O site apresenta suporte tecnológico, aulas e orientação, organização digital e pequenos projetos para pessoas, profissionais autônomos, coletivos e negócios locais. Tabela oficial de janeiro de 2027: Diagnóstico Digital R$30/30 min; Informática Expressa R$50/30 min (uma tarefa); Cuidados Digitais R$100/1h (uma prioridade); projetos sob orçamento e presencial com deslocamento acordado. O escopo final é combinado antes de cada atendimento.
 
 Depoimentos, fotos, áudios e vídeos só devem ser publicados com autorização. A seção de depoimentos está temporariamente oculta e todo áudio ou vídeo futuro deve ter transcrição ou descrição equivalente. Não inserir senhas, códigos, documentos pessoais ou outros dados sensíveis.
 
@@ -36,3 +36,10 @@ Depoimentos, fotos, áudios e vídeos só devem ser publicados com autorização
 A página usa idioma declarado, um único `h1`, títulos hierárquicos, landmarks semânticos, link para pular ao conteúdo, foco visível, contraste alto, navegação por teclado, `caption` e escopos na tabela, FAQ com `details`, áreas de toque confortáveis e suporte a `prefers-reduced-motion`. Áudio e vídeo futuros precisam de controles, transcrição e descrição.
 
 O texto evita prometer autonomia completa ou resultados garantidos. O orçamento final depende do escopo confirmado, do tempo total, do deslocamento e de custos diretos aprovados.
+
+## Catálogo de janeiro de 2027
+
+- `servicos/diagnostico-digital/index.html`, `servicos/informatica-expressa/index.html` e `servicos/cuidados-digitais/index.html`: páginas pesquisáveis e independentes, com metadados, valores, limites, contato e agendamento.
+- `assets/catalogo.css` e `assets/catalogo.js`: layout responsivo e busca local por termos normalizados, sem envio de dados. Com JavaScript desativado todo o catálogo permanece legível.
+- `sitemap.xml`: URLs das páginas de serviços.
+- O autodiagnóstico automatizado é uma etapa futura, separada da sessão humana de Diagnóstico Digital.
