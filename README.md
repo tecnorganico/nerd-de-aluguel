@@ -43,3 +43,8 @@ O texto evita prometer autonomia completa ou resultados garantidos. O orçamento
 - `assets/catalogo.css` e `assets/catalogo.js`: layout responsivo e busca local por termos normalizados, sem envio de dados. Com JavaScript desativado todo o catálogo permanece legível.
 - `sitemap.xml`: URLs das páginas de serviços.
 - O autodiagnóstico automatizado é uma etapa futura, separada da sessão humana de Diagnóstico Digital.
+
+## Contato contextual e agendamento
+
+- Cada tarefa do catálogo possui links estáticos WhatsApp e E-mail com assunto e texto previamente preenchidos; a pessoa revisa, completa e envia quando quiser. Nenhuma mensagem é enviada pelo site; não há coleta/armazenamento de dados do cliente.
+- `agendamento/index.html`: tutorial do Google Agenda, link direto oficial e auxílio pelo WhatsApp/E-mail. A agenda oferece slots de 30 min; alinhar sessões de 1h ou maiores antes de reservar. Nenhuma configuração do Google Agenda foi alterada.
