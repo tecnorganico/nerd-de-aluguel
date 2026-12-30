@@ -63,3 +63,5 @@ WhatsApp, e-mail e agenda têm ícones locais em `assets/contact-icons.svg` e `a
 ## Hierarquia dos canais
 
 WhatsApp é a primeira ação e usa verde constante nos temas dia, tarde e noite. Agendamento é alternativa secundária, apontando para o passo a passo; Google direto fica como atalho ou segunda ação dentro do guia. E-mail segue disponível. Página de agendamento oferece WhatsApp imediatamente se a pessoa preferir falar primeiro. Os contatos de cada tarefa mantêm rótulos e texto próprio.
+
+As mensagens de WhatsApp e e-mail são curtas, identificam apenas a tarefa ou serviço escolhido e não pedem aparelho, descrição escrita ou horário de preferência. O usuário pode explicar por texto ou áudio no WhatsApp, sem enviar nada automaticamente.
