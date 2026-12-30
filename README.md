@@ -55,3 +55,13 @@ O texto evita prometer autonomia completa ou resultados garantidos. O orçamento
 - `robots.txt` permite OAI-SearchBot, Googlebot e Bingbot e mantém GPTBot bloqueado, separando busca de treinamento (https://developers.openai.com/api/docs/bots).
 - `llms.txt` é um resumo opcional e público do catálogo, sem dados internos; não é garantia de inclusão no ChatGPT. As páginas HTML e sitemap são as fontes principais. Atualize preços, escopos e links em conjunto conforme tabela oficial vigente.
 - Google Search Central: https://developers.google.com/search/docs/fundamentals/seo-starter-guide e https://developers.google.com/search/docs/appearance/structured-data/sd-policies. Sem prometer posições, resultados enriquecidos ou inclusão imediata nos índices.
+
+## Ícones de contato
+
+WhatsApp, e-mail e agenda têm ícones locais em `assets/contact-icons.svg` e `assets/contact-icons.css` (Tabler Icons, licença MIT em `assets/contact-icons.LICENSE.txt`). Rótulos de texto e nomes acessíveis continuam presentes; a imagem não é a única indicação do canal. Nenhum link ou fluxo de envio/agenda foi alterado.
+
+## Hierarquia dos canais
+
+WhatsApp é a primeira ação e usa verde constante nos temas dia, tarde e noite. Agendamento é alternativa secundária, apontando para o passo a passo; Google direto fica como atalho ou segunda ação dentro do guia. E-mail segue disponível. Página de agendamento oferece WhatsApp imediatamente se a pessoa preferir falar primeiro. Os contatos de cada tarefa mantêm rótulos e texto próprio.
+
+As mensagens de WhatsApp e e-mail são curtas, identificam apenas a tarefa ou serviço escolhido e não pedem aparelho, descrição escrita ou horário de preferência. O usuário pode explicar por texto ou áudio no WhatsApp, sem enviar nada automaticamente.
