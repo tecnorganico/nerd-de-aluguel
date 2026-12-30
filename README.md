@@ -48,3 +48,10 @@ O texto evita prometer autonomia completa ou resultados garantidos. O orçamento
 
 - Cada tarefa do catálogo possui links estáticos WhatsApp e E-mail com assunto e texto previamente preenchidos; a pessoa revisa, completa e envia quando quiser. Nenhuma mensagem é enviada pelo site; não há coleta/armazenamento de dados do cliente.
 - `agendamento/index.html`: tutorial do Google Agenda, link direto oficial e auxílio pelo WhatsApp/E-mail. A agenda oferece slots de 30 min; alinhar sessões de 1h ou maiores antes de reservar. Nenhuma configuração do Google Agenda foi alterada.
+
+## SEO e busca por IA
+
+- Os títulos, meta descriptions, Open Graph e Twitter Card identificam cada página individualmente; JSON-LD conecta WebSite, Organization, WebPage, serviços/ofertas e caminhos de navegação.
+- `robots.txt` permite OAI-SearchBot, Googlebot e Bingbot e mantém GPTBot bloqueado, separando busca de treinamento (https://developers.openai.com/api/docs/bots).
+- `llms.txt` é um resumo opcional e público do catálogo, sem dados internos; não é garantia de inclusão no ChatGPT. As páginas HTML e sitemap são as fontes principais. Atualize preços, escopos e links em conjunto conforme tabela oficial vigente.
+- Google Search Central: https://developers.google.com/search/docs/fundamentals/seo-starter-guide e https://developers.google.com/search/docs/appearance/structured-data/sd-policies. Sem prometer posições, resultados enriquecidos ou inclusão imediata nos índices.
