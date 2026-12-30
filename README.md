@@ -59,3 +59,7 @@ O texto evita prometer autonomia completa ou resultados garantidos. O orçamento
 ## Ícones de contato
 
 WhatsApp, e-mail e agenda têm ícones locais em `assets/contact-icons.svg` e `assets/contact-icons.css` (Tabler Icons, licença MIT em `assets/contact-icons.LICENSE.txt`). Rótulos de texto e nomes acessíveis continuam presentes; a imagem não é a única indicação do canal. Nenhum link ou fluxo de envio/agenda foi alterado.
+
+## Hierarquia dos canais
+
+WhatsApp é a primeira ação e usa verde constante nos temas dia, tarde e noite. Agendamento é alternativa secundária, apontando para o passo a passo; Google direto fica como atalho ou segunda ação dentro do guia. E-mail segue disponível. Página de agendamento oferece WhatsApp imediatamente se a pessoa preferir falar primeiro. Os contatos de cada tarefa mantêm rótulos e texto próprio.
