@@ -1,16 +1,26 @@
-# nerd de aluguel — cuidados digitais
+# Nerd de Aluguel — Cuidados Digitais
 
-> Suporte tecnológico, organização digital e aulas de tecnologia, com atendimento humano e acessível.
+> Suporte tecnológico remoto, orientação, segurança de contas, backup, organização de arquivos e autonomia digital. Atendimento humano realizado por Rafael Ramires Baptista, com escopo, duração e valor combinados previamente.
 
-O Nerd de Aluguel oferece suporte a celulares, computadores e smart TVs, orientação individual, organização de arquivos e pequenos projetos. Atendimento remoto no Brasil; quando necessário, o atendimento presencial é combinado previamente.
+Site oficial: https://cuidadosdigitais.com.br/
 
-## Páginas públicas oficiais
+## Serviços de janeiro de 2027
 
-- [Página inicial](https://cuidadosdigitais.com.br/): serviços, referências de valores, processo de atendimento e contato.
-- [Suporte remoto](https://cuidadosdigitais.com.br/suporte.html): orientação para baixar o RustDesk e iniciar uma sessão de suporte.
+- [Diagnóstico Digital — R$ 30, até 30 minutos](https://cuidadosdigitais.com.br/servicos/diagnostico-digital/): conversa humana para quem ainda não sabe o que pedir ou como começar. Entender a situação, definir prioridades e receber orientação inicial, orçamento ou encaminhamento. Não promete reparo.
+- [Informática Expressa — R$ 50, até 30 minutos](https://cuidadosdigitais.com.br/servicos/informatica-expressa/): uma tarefa pontual em um aparelho e aplicativo. Câmera, microfone, áudio e chamadas; impressora e scanner; configuração de programas; e-mail já acessível; arquivos e PDF; configurações de celular/computador; navegador. Não inclui reparo físico ou procedimentos demorados.
+- [Cuidados Digitais — R$ 100, até uma hora](https://cuidadosdigitais.com.br/servicos/cuidados-digitais/): uma prioridade por sessão. Segurança de contas, autenticação em duas etapas, gerenciadores de senhas, privacidade, backup, organização de arquivos, acessibilidade, ferramentas livres e rotina digital. Migrações completas, recuperação de dados e acervos grandes têm orçamento próprio.
+- [Projetos e consultorias](https://cuidadosdigitais.com.br/#projetos): escopo, horas e entregas combinados previamente, incluindo acervos, migração, sites e formação. Atendimento presencial conforme disponibilidade, deslocamento combinado antes.
 
-## Contato profissional
+## Agendar e entrar em contato
 
+- [Como agendar, passo a passo](https://cuidadosdigitais.com.br/agendamento/): tutorial para reservar um horário. A agenda tem blocos mínimos de 30 min; para sessões de uma hora ou mais, alinhar primeiro com o profissional.
+- [Agenda oficial](https://calendar.app.google/8dMaFYmwD6MR1dbp6): escolha de horários disponíveis no Google Agenda.
+- [Suporte remoto e RustDesk](https://cuidadosdigitais.com.br/suporte.html): orientação para acessar a sessão de suporte.
+- WhatsApp: +55 21 97722-9377 — https://wa.me/5521977229377
 - E-mail: ramires@cuidadosdigitais.com.br
 
-As condições atuais de atendimento devem ser consultadas nas páginas oficiais. Este documento resume conteúdo público e não substitui o site.
+## Escopo e privacidade
+
+Atendimento remoto para pessoas no Brasil; atendimento presencial mediante combinação prévia. O valor e o escopo precisam ser confirmados antes da execução; não há promessa de consertar qualquer problema em 30 minutos. A página não envia mensagens automaticamente, e a triagem por WhatsApp é breve e gratuita. O diagnóstico pago é uma sessão humana; o autodiagnóstico automatizado ainda não foi lançado. Nunca é necessário compartilhar senhas pessoais ou códigos de recuperação de conta com o prestador.
+
+Os preços acima correspondem ao catálogo oficial de janeiro de 2027. Para condições atualizadas, consulte as páginas de serviço, que são a fonte pública principal.
