@@ -3,7 +3,7 @@
   <head>
     <!-- Idioma, codificação e compatibilidade básica. -->
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <!-- Favicon compartilhado com a página inicial, incluindo fallback de navegadores antigos. -->
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" sizes="any" />
@@ -273,6 +273,8 @@
       }
     .support-contacts{display:flex;flex-wrap:wrap;gap:.75rem;margin:1rem 0}.support-contacts .contact-action{min-height:44px;display:inline-flex;align-items:center;justify-content:center;border:2px solid var(--ink);border-radius:999px;padding:.6rem 1rem;text-decoration:none;font-weight:700}.support-contacts .contact-action:hover{text-decoration:underline}.actions{display:flex;flex-wrap:wrap;gap:.75rem;align-items:center}.actions .button{min-height:44px}</style>
   <link rel="stylesheet" href="/assets/contact-icons.css">
+<link rel="stylesheet" href="/assets/acessibilidade.css">
+<script src="/assets/acessibilidade.js" defer></script>
 </head>
   <body>
     <!-- Link de salto evita atravessar a navegação a cada visita com teclado. -->
@@ -282,12 +284,7 @@
     <header>
       <div class="nav-wrap">
         <a class="brand" href="index.html" aria-label="nerd de aluguel, página inicial">nerd <span>de aluguel</span></a>
-        <nav aria-label="navegação principal">
-          <ul>
-            <li><a href="index.html#servicos">serviços e valores</a></li><li><a href="index.html">início</a></li>
-            <li><a href="#downloads">downloads</a></li><li><a class="icon-link cta-whatsapp nav-wa" href="https://wa.me/5521977229377?text=Oi%2C%20Ramires!%20Preciso%20de%20suporte%20remoto." data-channel="whatsapp"><svg class="contact-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/contact-icons.svg#whatsapp"></use></svg><span>WhatsApp</span></a></li><li><a href="/agendamento/" class="icon-link" data-channel="calendar"><svg class="contact-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/contact-icons.svg#calendar"></use></svg>agendar</a></li>
-          </ul>
-        </nav>
+        <nav class="nda-main-nav" aria-label="Navegação principal"><ul><li><a class="icon-link cta-whatsapp nav-wa" href="https://wa.me/5521977229377?text=Oi%2C%20Ramires!%20Preciso%20de%20suporte%20remoto." data-channel="whatsapp"><svg class="contact-icon nav-icon" width="22" height="22" aria-hidden="true" focusable="false"><use href="/assets/contact-icons.svg#whatsapp"></use></svg><span>WhatsApp</span></a></li><li><a href="/#servicos"><svg width="24" height="24" class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>Serviços</span></a></li><li><a href="/#precos"><svg width="24" height="24" class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2v20m5-16H9a4 4 0 0 0 0 8h6a3 3 0 0 1 0 6H6"/></svg><span>Valores</span></a></li><li><a href="/agendamento/" data-channel="calendar"><svg class="nav-icon contact-icon" width="24" height="24" aria-hidden="true" focusable="false"><use href="/assets/contact-icons.svg#calendar"></use></svg><span>Agendar</span></a></li><li><button type="button" data-a11y-open hidden aria-label="Acessibilidade do site" aria-haspopup="dialog" aria-controls="acessibilidade"><svg width="24" height="24" class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="4" r="2"/><path d="m3 8 9 2 9-2M12 10v5m0 0-4 7m4-7 4 7"/></svg><span>Ajustes</span></button></li></ul></nav>
       </div>
     </header>
 
@@ -421,5 +418,17 @@
         systemMessage.textContent = "não identificamos seu sistema. escolha uma das versões abaixo.";
       }
     </script>
-  </body>
+  <dialog class="a11y-dialog" id="acessibilidade" aria-labelledby="a11y-title">
+  <div class="a11y-heading"><h2 id="a11y-title">Acessibilidade do site</h2><button type="button" data-a11y-close aria-label="Fechar ajustes">Fechar ×</button></div>
+  <div class="a11y-controls">
+  <div><span id="a11y-size-label">Tamanho do texto</span><div class="a11y-size" role="group" aria-labelledby="a11y-size-label"><button type="button" data-a11y-size="-10" aria-label="Diminuir texto">A−</button><output aria-live="polite">100%</output><button type="button" data-a11y-size="10" aria-label="Aumentar texto">A+</button></div></div>
+  <label>Fonte <select data-a11y-font><option value="default">Padrão</option><option value="serif">Serifa</option><option value="hyperlegible">Atkinson Hyperlegible</option><option value="dyslexic">OpenDyslexic</option></select></label>
+  <label>Tema <select data-a11y-theme><option value="dia">Claro (dia)</option><option value="tarde">Tarde</option><option value="noite">Escuro (noite)</option><option value="contraste">Alto contraste</option></select></label>
+  <label>Espaçamento <select data-a11y-spacing><option value="normal">Padrão</option><option value="wide">Ampliado</option></select></label>
+  <label class="a11y-check"><input type="checkbox" data-a11y-motion> Reduzir movimentos</label>
+  <p class="a11y-note">Suas escolhas ficam neste navegador. Você pode restaurá-las quando quiser.</p>
+  <button type="button" data-a11y-reset>Restaurar padrão</button>
+  </div>
+</dialog>
+</body>
 </html>
