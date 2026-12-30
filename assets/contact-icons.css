@@ -1,0 +1,10 @@
+/* Contact and booking visual cues, with visible text and accessible targets. */
+a.icon-link { display: inline-flex; align-items: center; gap: .42rem; min-height: 44px; }
+a.icon-link > .contact-icon { width: 1.35rem; height: 1.35rem; flex: 0 0 1.35rem; display: block; }
+a.icon-link[data-channel="whatsapp"] > .contact-icon { color: #087c3c; }
+[data-theme="night"] a.icon-link[data-channel="whatsapp"] > .contact-icon { color: #72dc9e; }
+[data-theme="afternoon"] a.icon-link[data-channel="whatsapp"] > .contact-icon { color: #08703a; }
+a.icon-link.contact-action { justify-content: center; min-width: 0; line-height: 1.35; }
+a.icon-link.button { justify-content: center; }
+a.icon-link:focus-visible { outline-offset: 4px; }
+/* The text remains visible; the icon never becomes the only label. */
